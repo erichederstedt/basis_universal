@@ -1,6 +1,6 @@
 {
   "name": "basis_universal",
-  "version": "1.16.4",
+  "version": "1.16.4-1",
   "description": "A package that runs the basis_universal executable",
   "main": "cli.js",
   "bin": {
