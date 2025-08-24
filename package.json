@@ -1,0 +1,19 @@
+{
+  "name": "basis_universal",
+  "version": "1.16.4",
+  "description": "A package that runs the basis_universal executable",
+  "main": "cli.js",
+  "bin": {
+    "basisu": "./cli.js"
+  },
+  "files": [
+    "bin/",
+    "cli.js"
+  ],
+  "keywords": [
+    "cli",
+    "executable"
+  ],
+  "author": "eric.hederstedt",
+  "license": "MIT"
+}
