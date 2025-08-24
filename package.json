@@ -11,9 +11,9 @@
     "cli.js"
   ],
   "keywords": [
-    "cli",
-    "executable"
+    "basisu"
   ],
   "author": "eric.hederstedt",
+  "homepage": "https://github.com/erichederstedt/basis_universal",
   "license": "MIT"
 }
